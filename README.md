@@ -249,6 +249,17 @@ Potential extensions include:
 
 ---
 
+## 👨‍💻 Author
+
+**Satyam Kumar Singh**
+
+AI/ML Engineering Student | Python • Machine Learning • Data Analytics
+
+- GitHub: https://github.com/satyamkr11
+- LinkedIn: https://www.linkedin.com/in/satyam-kumar-singh-439225303
+
+---
+
 ## License
 
 This project is available under the **MIT License**.
