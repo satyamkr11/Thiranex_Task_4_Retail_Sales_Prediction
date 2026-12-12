@@ -1,0 +1,4 @@
+-r requirements.txt
+notebook>=7,<8
+ipykernel==6.30.1
+nbclient==0.10.2
